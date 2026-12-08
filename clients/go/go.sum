@@ -257,8 +257,8 @@ github.com/oasisprotocol/deoxysii v0.0.0-20220228165953-2091330c22b7 h1:1102pQc2
 github.com/oasisprotocol/deoxysii v0.0.0-20220228165953-2091330c22b7/go.mod h1:UqoUn6cHESlliMhOnKLWr+CBH+e3bazUPvFj1XZwAjs=
 github.com/oasisprotocol/oasis-core/go v0.2606.0 h1:g6mjJ1kq/R/4xq3s75eac8I/fUOpxc/9ZQhJNdp+ntU=
 github.com/oasisprotocol/oasis-core/go v0.2606.0/go.mod h1:1wGeNfbL8YgErnVc+ZIV3LmsGrtw/tu9IlLpOl4XcCg=
-github.com/oasisprotocol/oasis-sdk/client-sdk/go v0.17.0 h1:AuLVIubVxmlAIjH5tBTvvdGLfdppmSwVa55MW/IKIds=
-github.com/oasisprotocol/oasis-sdk/client-sdk/go v0.17.0/go.mod h1:KObCZNXFbt9A8rjgHKcd4Bs7S7hNUvwFKaxka9sOWC8=
+github.com/oasisprotocol/oasis-sdk/client-sdk/go v0.18.0 h1:o3Yi8ANmmodmzSjWBu6+zf8F8BCoKLBnd9Qa2V1vWY8=
+github.com/oasisprotocol/oasis-sdk/client-sdk/go v0.18.0/go.mod h1:UvUJDPt+SMfSrsa9vvW0v9yYhI6DOT5pxvtQnIfFDgk=
 github.com/oklog/run v1.1.0 h1:GEenZ1cK0+q0+wsJew9qUg/DyD8k3JzYsZAi5gYi2mA=
 github.com/oklog/run v1.1.0/go.mod h1:sVPdnTZT1zYwAJeCMu2Th4T21pA3FPOQRfWjQlk7DVU=
 github.com/onsi/ginkgo v1.6.0/go.mod h1:lLunBs/Ym6LB5Z9jYTR76FiuTmxDTDusOGeTQH+WWjE=

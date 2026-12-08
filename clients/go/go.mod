@@ -17,7 +17,7 @@ require (
 	github.com/oasisprotocol/curve25519-voi v0.0.0-20261124131029-91a58be5f96f
 	github.com/oasisprotocol/deoxysii v0.0.0-20220228165953-2091330c22b7
 	github.com/oasisprotocol/oasis-core/go v0.2606.0
-	github.com/oasisprotocol/oasis-sdk/client-sdk/go v0.17.0
+	github.com/oasisprotocol/oasis-sdk/client-sdk/go v0.18.0
 )
 
 require (
