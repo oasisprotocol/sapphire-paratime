@@ -1,6 +1,6 @@
 module github.com/oasisprotocol/sapphire-paratime/clients/go
 
-go 1.27.2
+go 1.27.4
 
 replace (
 	// Should be synced with Oasis Core as replace directives are not propagated.
