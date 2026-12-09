@@ -8,7 +8,7 @@ with open('requirements.txt', 'r') as handle:
 
 setup(
     author="oasisprotocol",
-    author_email="team@oasisprotocol.org",
+    author_email="team@oasis.net",
     classifiers=[
         "Development Status :: 3 - Alpha",
         "Intended Audience :: Developers",

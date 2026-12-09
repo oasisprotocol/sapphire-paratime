@@ -25,7 +25,7 @@ wheel:
 
 docs:
 	@rm -rf docs; mkdir docs
-	@cd docs && sphinx-quickstart --quiet --sep --project=sapphirepy --author='team@oasisprotocol.org' --ext-autodoc --ext-viewcode
+	@cd docs && sphinx-quickstart --quiet --sep --project=sapphirepy --author='team@oasis.net' --ext-autodoc --ext-viewcode
 	@sed -i "s/^copyright = .*/copyright = '$$(date +%Y), Oasis Protocol Foundation'/" docs/source/conf.py
 	@pip install furo
 	@sed -i "s/^html_theme = 'alabaster'/html_theme = 'furo'/" docs/source/conf.py
