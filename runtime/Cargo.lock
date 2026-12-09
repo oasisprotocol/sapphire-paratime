@@ -1850,11 +1850,11 @@ dependencies = [
 
 [[package]]
 name = "keymanager"
-version = "0.7.1"
-source = "git+https://github.com/oasisprotocol/keymanager-paratime?tag=v0.7.1#729ec725bfe8c227ee3b1594c4afdcddfa3a5ed4"
+version = "0.8.0-testnet"
+source = "git+https://github.com/oasisprotocol/keymanager-paratime?tag=v0.8.0-testnet#569107c2a7acd00667a121aea9537807782eae2d"
 dependencies = [
- "oasis-core-keymanager 0.0.0 (git+https://github.com/oasisprotocol/oasis-core?tag=v26.3)",
- "oasis-core-runtime 0.0.0 (git+https://github.com/oasisprotocol/oasis-core?tag=v26.3)",
+ "oasis-core-keymanager",
+ "oasis-core-runtime",
 ]
 
 [[package]]
@@ -1935,15 +1935,6 @@ name = "log"
 version = "0.4.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "953f07c43838f8e6f9758cab68bf5bed85465e7587ebe0b823f1bcd81978ad3a"
-
-[[package]]
-name = "lru"
-version = "0.18.5"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ef9ac18847474e638e3702b76c65d4eb93428471a74778ef0f1be711717f89b5"
-dependencies = [
- "hashbrown 0.17.1",
-]
 
 [[package]]
 name = "lru"
@@ -2193,34 +2184,6 @@ checksum = "5fe0d7f5a7c55eba7e8e845046c6c81332f4fa4997f0ed497b9f44db1d7f2050"
 [[package]]
 name = "oasis-core-keymanager"
 version = "0.0.0"
-source = "git+https://github.com/oasisprotocol/oasis-core?tag=v26.3#b57641b4537363e61e6d118610ae4b8a01d6026c"
-dependencies = [
- "anyhow",
- "async-trait",
- "base64",
- "futures",
- "group",
- "lazy_static",
- "lru 0.18.5",
- "oasis-cbor",
- "oasis-core-runtime 0.0.0 (git+https://github.com/oasisprotocol/oasis-core?tag=v26.3)",
- "p256",
- "p384",
- "rand 0.10.3",
- "rustc-hex",
- "secret-sharing 0.1.0 (git+https://github.com/oasisprotocol/oasis-core?tag=v26.3)",
- "sgx-isa",
- "sp800-185",
- "thiserror 2.0.21",
- "tiny-keccak 2.0.2",
- "tokio",
- "x25519-dalek",
- "zeroize",
-]
-
-[[package]]
-name = "oasis-core-keymanager"
-version = "0.0.0"
 source = "git+https://github.com/oasisprotocol/oasis-core?tag=v26.6#4a82f083b500e2c72eac8dd9f17d56f2779b5cbc"
 dependencies = [
  "anyhow",
@@ -2229,81 +2192,20 @@ dependencies = [
  "futures",
  "group",
  "lazy_static",
- "lru 0.19.2",
+ "lru",
  "oasis-cbor",
- "oasis-core-runtime 0.0.0 (git+https://github.com/oasisprotocol/oasis-core?tag=v26.6)",
+ "oasis-core-runtime",
  "p256",
  "p384",
  "rand 0.10.3",
  "rustc-hex",
- "secret-sharing 0.1.0 (git+https://github.com/oasisprotocol/oasis-core?tag=v26.6)",
+ "secret-sharing",
  "sgx-isa",
  "sp800-185",
  "thiserror 2.0.21",
  "tiny-keccak 2.0.2",
  "tokio",
  "x25519-dalek",
- "zeroize",
-]
-
-[[package]]
-name = "oasis-core-runtime"
-version = "0.0.0"
-source = "git+https://github.com/oasisprotocol/oasis-core?tag=v26.3#b57641b4537363e61e6d118610ae4b8a01d6026c"
-dependencies = [
- "anyhow",
- "arbitrary",
- "async-trait",
- "base64",
- "base64-serde",
- "bech32",
- "bitflags 2.13.0",
- "byteorder",
- "cfg-if",
- "chrono",
- "crossbeam",
- "curve25519-dalek 5.1.0",
- "deoxysii",
- "ed25519-dalek",
- "futures",
- "hmac",
- "honggfuzz",
- "impl-trait-for-tuples",
- "intrusive-collections",
- "lazy_static",
- "log",
- "lru 0.18.5",
- "mbedtls",
- "num-bigint 0.4.8",
- "num-derive",
- "num-traits",
- "oasis-cbor",
- "oid-registry",
- "percent-encoding",
- "rand 0.10.3",
- "rsa",
- "rustc-hex",
- "serde",
- "serde_json",
- "sgx-isa",
- "sha2 0.11.1",
- "slog",
- "slog-json",
- "slog-scope",
- "slog-stdlog",
- "snow",
- "sp800-185",
- "tendermint",
- "tendermint-light-client",
- "tendermint-proto",
- "tendermint-rpc",
- "thiserror 2.0.21",
- "tiny-keccak 2.0.2",
- "tokio",
- "tokio-retry",
- "x25519-dalek",
- "x509-parser 0.17.0",
- "yasna 0.6.0",
  "zeroize",
 ]
 
@@ -2333,7 +2235,7 @@ dependencies = [
  "intrusive-collections",
  "lazy_static",
  "log",
- "lru 0.19.2",
+ "lru",
  "mbedtls",
  "num-bigint 0.4.8",
  "num-derive",
@@ -2363,7 +2265,7 @@ dependencies = [
  "tokio",
  "tokio-retry",
  "x25519-dalek",
- "x509-parser 0.18.1",
+ "x509-parser",
  "yasna 0.6.0",
  "zeroize",
 ]
@@ -2385,12 +2287,12 @@ dependencies = [
  "hmac",
  "impl-trait-for-tuples",
  "k256",
- "lru 0.19.2",
+ "lru",
  "merlin",
  "num-traits",
  "oasis-cbor",
- "oasis-core-keymanager 0.0.0 (git+https://github.com/oasisprotocol/oasis-core?tag=v26.6)",
- "oasis-core-runtime 0.0.0 (git+https://github.com/oasisprotocol/oasis-core?tag=v26.6)",
+ "oasis-core-keymanager",
+ "oasis-core-runtime",
  "oasis-runtime-sdk-macros",
  "once_cell",
  "p256",
@@ -3163,23 +3065,6 @@ dependencies = [
  "der 0.8.2",
  "hybrid-array",
  "subtle",
- "zeroize",
-]
-
-[[package]]
-name = "secret-sharing"
-version = "0.1.0"
-source = "git+https://github.com/oasisprotocol/oasis-core?tag=v26.3#b57641b4537363e61e6d118610ae4b8a01d6026c"
-dependencies = [
- "anyhow",
- "group",
- "hex-literal",
- "honggfuzz",
- "p384",
- "rand 0.10.3",
- "sha3 0.12.0",
- "subtle",
- "thiserror 2.0.21",
  "zeroize",
 ]
 
@@ -4556,23 +4441,6 @@ dependencies = [
  "curve25519-dalek 5.1.0",
  "rand_core 0.10.1",
  "zeroize",
-]
-
-[[package]]
-name = "x509-parser"
-version = "0.17.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4569f339c0c402346d4a75a9e39cf8dad310e287eef1ff56d4c68e5067f53460"
-dependencies = [
- "asn1-rs",
- "data-encoding",
- "der-parser",
- "lazy_static",
- "nom",
- "oid-registry",
- "rusticata-macros",
- "thiserror 2.0.21",
- "time",
 ]
 
 [[package]]
