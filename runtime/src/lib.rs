@@ -242,8 +242,8 @@ impl sdk::Runtime for Runtime {
         if is_testnet() {
             // Testnet.
             Some(TrustRoot {
-                height: 30000000,
-                hash: "ac98ec3d9de10d890b011a70fda7e48d297f18809413cfec7b7ec89514a31977".into(),
+                height: 33000000,
+                hash: "9a48e952b0849dbfb91041e2dba0d481c3fa45fac5d62cb1c2a18c309a3a63a7".into(),
                 runtime_id: "000000000000000000000000000000000000000000000000a6d1e3ebf60dff6c"
                     .into(),
                 chain_context: "0b91b8e4e44b2003a7c5e23ddadb5e14ef5345c0ebcb3ddcae07fa2f244cab76"
