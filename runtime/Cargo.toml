@@ -1,7 +1,7 @@
 [package]
 name = "sapphire-paratime"
-version = "1.3.0"
-authors = ["Oasis Protocol Foundation <info@oasisprotocol.org>"]
+version = "1.4.0-testnet"
+authors = ["Oasis Protocol Foundation <info@oasis.net>"]
 edition = "2021"
 license = "Apache-2.0"
 
