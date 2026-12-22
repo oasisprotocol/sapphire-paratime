@@ -1850,8 +1850,8 @@ dependencies = [
 
 [[package]]
 name = "keymanager"
-version = "0.8.0-testnet"
-source = "git+https://github.com/oasisprotocol/keymanager-paratime?tag=v0.8.0-testnet#569107c2a7acd00667a121aea9537807782eae2d"
+version = "0.8.0"
+source = "git+https://github.com/oasisprotocol/keymanager-paratime?tag=v0.8.0#3dcdc2ed92bb4378978464604bdffd31ed806dd0"
 dependencies = [
  "oasis-core-keymanager",
  "oasis-core-runtime",
