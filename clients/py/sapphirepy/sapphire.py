@@ -322,11 +322,11 @@ class ConstructSapphireMiddlewareBuilder(Web3MiddlewareBuilder):
                         # Get transaction count - inline if
                         nonce = (
                             await self._w3.eth.get_transaction_count(
-                                self._w3.to_checksum_address(from_address)
+                                self._w3.to_checksum_address(from_address) # type: ignore[call-overload]
                             )
                             if isinstance(self._w3, AsyncWeb3)
                             else self._w3.eth.get_transaction_count(
-                                self._w3.to_checksum_address(from_address)
+                                self._w3.to_checksum_address(from_address) # type: ignore[call-overload]
                             )
                         )
                         # Get block and extract hash - inline if
@@ -340,7 +340,7 @@ class ConstructSapphireMiddlewareBuilder(Web3MiddlewareBuilder):
                             "nonce": nonce,
                             "block_number": block_number,
                             "block_hash": block_hash,
-                            "gas_price": self._w3.to_wei(
+                            "gas_price": self._w3.to_wei( # type: ignore[call-overload]
                                 params[0].get("gasPrice", DEFAULT_GAS_PRICE), "wei"
                             ),
                         })
