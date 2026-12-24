@@ -571,11 +571,11 @@
                         <span class="c1"># Get transaction count - inline if</span>
                         <span class="n">nonce</span> <span class="o">=</span> <span class="p">(</span>
                             <span class="k">await</span> <span class="bp">self</span><span class="o">.</span><span class="n">_w3</span><span class="o">.</span><span class="n">eth</span><span class="o">.</span><span class="n">get_transaction_count</span><span class="p">(</span>
-                                <span class="bp">self</span><span class="o">.</span><span class="n">_w3</span><span class="o">.</span><span class="n">to_checksum_address</span><span class="p">(</span><span class="n">from_address</span><span class="p">)</span>
+                                <span class="bp">self</span><span class="o">.</span><span class="n">_w3</span><span class="o">.</span><span class="n">to_checksum_address</span><span class="p">(</span><span class="n">from_address</span><span class="p">)</span> <span class="c1"># type: ignore[call-overload]</span>
                             <span class="p">)</span>
                             <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_w3</span><span class="p">,</span> <span class="n">AsyncWeb3</span><span class="p">)</span>
                             <span class="k">else</span> <span class="bp">self</span><span class="o">.</span><span class="n">_w3</span><span class="o">.</span><span class="n">eth</span><span class="o">.</span><span class="n">get_transaction_count</span><span class="p">(</span>
-                                <span class="bp">self</span><span class="o">.</span><span class="n">_w3</span><span class="o">.</span><span class="n">to_checksum_address</span><span class="p">(</span><span class="n">from_address</span><span class="p">)</span>
+                                <span class="bp">self</span><span class="o">.</span><span class="n">_w3</span><span class="o">.</span><span class="n">to_checksum_address</span><span class="p">(</span><span class="n">from_address</span><span class="p">)</span> <span class="c1"># type: ignore[call-overload]</span>
                             <span class="p">)</span>
                         <span class="p">)</span>
                         <span class="c1"># Get block and extract hash - inline if</span>
@@ -589,7 +589,7 @@
                             <span class="s2">"nonce"</span><span class="p">:</span> <span class="n">nonce</span><span class="p">,</span>
                             <span class="s2">"block_number"</span><span class="p">:</span> <span class="n">block_number</span><span class="p">,</span>
                             <span class="s2">"block_hash"</span><span class="p">:</span> <span class="n">block_hash</span><span class="p">,</span>
-                            <span class="s2">"gas_price"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">_w3</span><span class="o">.</span><span class="n">to_wei</span><span class="p">(</span>
+                            <span class="s2">"gas_price"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">_w3</span><span class="o">.</span><span class="n">to_wei</span><span class="p">(</span> <span class="c1"># type: ignore[call-overload]</span>
                                 <span class="n">params</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"gasPrice"</span><span class="p">,</span> <span class="n">DEFAULT_GAS_PRICE</span><span class="p">),</span> <span class="s2">"wei"</span>
                             <span class="p">),</span>
                         <span class="p">})</span>
